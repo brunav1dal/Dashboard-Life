@@ -1,0 +1,275 @@
+.coop-home {
+  --coop-sidebar: 245px;
+  background: #bce6a4;
+  min-height: 100svh;
+}
+.coop-home .workspace {
+  margin-left: 0;
+  background: transparent;
+}
+.coop-home main {
+  padding: 0;
+  max-width: none;
+  position: relative;
+}
+.coop-home .topbar {
+  position: absolute;
+  z-index: 8;
+  top: 0;
+  left: var(--coop-sidebar);
+  right: 0;
+  height: 68px;
+  background: transparent;
+  border: 0;
+  padding: 0 32px;
+  color: #35632c;
+}
+.coop-home .topbar strong {
+  color: #224e29;
+}
+.coop-home .year-picker {
+  background: #e7ffd4bb;
+  border-color: #6ba45766;
+  color: #245329;
+  backdrop-filter: blur(10px);
+}
+.coop-home .page-heading {
+  position: absolute;
+  z-index: 6;
+  top: 86px;
+  left: calc(var(--coop-sidebar) + 32px);
+  right: 32px;
+  margin: 0;
+  pointer-events: none;
+}
+.coop-home .page-heading > * {
+  pointer-events: auto;
+}
+.coop-home .page-heading h1 {
+  color: #143e23;
+}
+.coop-home .page-heading .eyebrow {
+  color: #3b7038;
+}
+.coop-home .backup-button {
+  background: #e7ffd4b8;
+  border-color: #6ba45766;
+  color: #245329;
+  backdrop-filter: blur(10px);
+}
+.coop-home .sidebar {
+  top: 14px;
+  bottom: 14px;
+  left: 14px;
+  width: calc(var(--coop-sidebar) - 28px);
+  padding: 26px 16px 20px;
+  border: 1px solid #e8ffd040;
+  border-radius: 18px;
+  background: #194c2edb;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 40px #153a2526;
+  color: #f2ffe9;
+}
+.coop-home .brand-light {
+  color: #c5e5b6;
+}
+.coop-home .brand-icon {
+  color: #d1f29c;
+}
+.coop-home .nav-caption {
+  color: #b5d4a7;
+}
+.coop-home .nav-item {
+  color: #d8edcd;
+  padding: 12px 11px;
+  gap: 10px;
+}
+.coop-home .nav-item:hover {
+  background: #ffffff1a;
+}
+.coop-home .nav-item.active {
+  background: #e2f7c9;
+  color: #24512c;
+}
+.coop-home .profile {
+  border-color: #d8edcd33;
+}
+.coop-home .profile div > span {
+  color: #bdd3b4;
+}
+.coop-home .avatar {
+  background: #e5f6cf2b;
+  color: #edffdd;
+}
+.coop-home .coop-immersive {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  margin: 0 0 28px;
+  overflow: clip;
+  background: #bce6a4;
+}
+.coop-home .coop-immersive .coop-heading {
+  position: absolute;
+  top: 170px;
+  left: calc(var(--coop-sidebar) + 32px);
+  right: 32px;
+  z-index: 4;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  backdrop-filter: none;
+  pointer-events: none;
+}
+.coop-home .coop-immersive .coop-heading > * {
+  pointer-events: auto;
+}
+.coop-home .coop-immersive .coop-scene-controls {
+  pointer-events: none;
+}
+.coop-home .coop-immersive .coop-scene-controls > button {
+  pointer-events: auto;
+}
+.coop-home .coop-immersive .coop-heading h2 {
+  color: #164326;
+}
+.coop-home .coop-bird-count {
+  background: #2d7334cf;
+  color: #f4ffe9;
+}
+.coop-home .coop-immersive .coop-layout {
+  min-height: 100svh;
+}
+.coop-home .coop-immersive .coop-canvas-wrap {
+  height: 100svh;
+  top: 0;
+}
+.coop-home .coop-immersive .coop-scene-controls {
+  top: 232px;
+  right: 32px;
+  z-index: 3;
+}
+.coop-home .coop-scene-controls .secondary,
+.coop-home .coop-header-actions > .secondary {
+  background: #e7ffd4ce;
+  border-color: #6ba45766;
+  color: #245329;
+  backdrop-filter: blur(10px);
+}
+.coop-home .coop-floating-content {
+  padding: calc(100svh + 240px) 32px 36px calc(var(--coop-sidebar) + 32px);
+}
+.coop-home .coop-immersive .coop-customizer {
+  position: fixed;
+  top: 80px;
+  right: 24px;
+  z-index: 12;
+  max-height: calc(100svh - 110px);
+  overflow-y: auto;
+}
+.coop-home .coop-immersive .flock-selector {
+  padding-left: calc(var(--coop-sidebar) + 32px);
+  padding-right: 32px;
+  background: #dcf6c7a8;
+}
+.coop-home main > .stats,
+.coop-home .overview-goals,
+.coop-home .main-footer {
+  margin-left: calc(var(--coop-sidebar) + 32px);
+  margin-right: 32px;
+}
+.coop-home main > .error,
+.coop-home main > .notice {
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  max-width: 420px;
+  z-index: 20;
+}
+.coop-home .main-footer {
+  border-color: #57954355;
+  color: #3e7437;
+}
+.coop-home .overview-goals {
+  padding-bottom: 10px;
+}
+@media (max-width: 1200px) {
+  .coop-home {
+    --coop-sidebar: 215px;
+  }
+  .coop-home .brand {
+    font-size: 16px;
+  }
+  .coop-home .coop-floating-content {
+    padding-left: calc(var(--coop-sidebar) + 24px);
+    padding-right: 24px;
+  }
+  .coop-home .coop-immersive .flock-selector {
+    padding-left: calc(var(--coop-sidebar) + 24px);
+    padding-right: 24px;
+  }
+}
+@media (max-width: 900px) {
+  .coop-home {
+    --coop-sidebar: 0px;
+  }
+  .coop-home .sidebar {
+    width: 220px;
+  }
+  .coop-home .topbar {
+    left: 0;
+    padding: 0 20px;
+  }
+  .coop-home .page-heading,
+  .coop-home .coop-immersive .coop-heading {
+    left: 24px;
+    right: 24px;
+  }
+  .coop-home main > .stats,
+  .coop-home .overview-goals,
+  .coop-home .main-footer {
+    margin-left: 24px;
+    margin-right: 24px;
+  }
+  .coop-home .coop-immersive .flock-selector {
+    padding-left: 24px;
+  }
+}
+@media (max-width: 640px) {
+  .coop-home .topbar {
+    padding: 0 16px;
+  }
+  .coop-home .page-heading {
+    top: 80px;
+    left: 18px;
+    right: 18px;
+  }
+  .coop-home .coop-immersive .coop-heading {
+    top: 222px;
+    left: 18px;
+    right: 18px;
+  }
+  .coop-home .coop-immersive .coop-scene-controls {
+    top: 274px;
+    right: 16px;
+  }
+  .coop-home .coop-floating-content {
+    padding: calc(100svh + 200px) 14px 28px;
+  }
+  .coop-home .coop-immersive .flock-selector {
+    padding: 14px;
+    background: #dcf6c7bb;
+  }
+  .coop-home .coop-immersive .coop-customizer {
+    top: 76px;
+    left: 16px;
+    right: 16px;
+    max-height: calc(100svh - 96px);
+  }
+  .coop-home main > .stats,
+  .coop-home .overview-goals,
+  .coop-home .main-footer {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+}
